@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Garden Dining Room · Three.js</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2334433b'/><path d='M6 13h20M9 13v11M23 13v11' stroke='%23e2b36f' stroke-width='3' stroke-linecap='round'/></svg>" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Interactive 3D dining room"></canvas>
+
+    <header class="title">
+      <h1>The Garden Dining Room</h1>
+      <p>Drag to look around, scroll to zoom, right-drag to pan</p>
+    </header>
+
+    <nav class="controls" aria-label="Scene controls">
+      <div class="group" id="views" role="group" aria-label="Camera view">
+        <button data-view="room" aria-pressed="true">Room</button>
+        <button data-view="table" aria-pressed="false">Table</button>
+        <button data-view="lounge" aria-pressed="false">Lounge</button>
+        <button data-view="study" aria-pressed="false">Study</button>
+        <button data-view="above" aria-pressed="false">Above</button>
+      </div>
+      <div class="group" id="moods" role="group" aria-label="Lighting">
+        <button data-mood="day" aria-pressed="true">Day</button>
+        <button data-mood="evening" aria-pressed="false">Evening</button>
+      </div>
+    </nav>
+
+    <div class="loader" id="loader" role="status">
+      <p id="loader-text">Furnishing the room</p>
+      <div class="bar"><span id="loader-bar"></span></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

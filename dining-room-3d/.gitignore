@@ -1,0 +1,10 @@
+# The repository root ignores package.json / package-lock.json,
+# but this project needs them for `npm install`.
+!package.json
+!package-lock.json
+
+node_modules
+dist
+*.local
+*.log
+*.zip
